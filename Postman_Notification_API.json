@@ -1,0 +1,95 @@
+{
+  "info": {
+    "name": "Notification System API",
+    "description": "Postman collection for Notification System API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{AUTH_TOKEN}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Get All Notifications",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{AUTH_TOKEN}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{BASE_URL}}/notifications",
+          "host": [
+            "{{BASE_URL}}"
+          ],
+          "path": [
+            "notifications"
+          ]
+        },
+        "description": "Fetch all notifications from the evaluation service"
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{AUTH_TOKEN}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{BASE_URL}}/notifications",
+              "host": [
+                "{{BASE_URL}}"
+              ],
+              "path": [
+                "notifications"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"notifications\": [\n    {\n      \"ID\": \"d146095a-0d86-4a34-9e69-3900a14576bc\",\n      \"Type\": \"Result\",\n      \"Message\": \"mid-sem\",\n      \"Timestamp\": \"2026-04-22 17:51:30\"\n    },\n    {\n      \"ID\": \"b283218f-ea5a-4b7c-93a9-1f2f240d64b0\",\n      \"Type\": \"Placement\",\n      \"Message\": \"CSX Corporation hiring\",\n      \"Timestamp\": \"2026-04-22 17:51:18\"\n    },\n    {\n      \"ID\": \"81589ada-0ad3-4f77-9554-f52fb558e09d\",\n      \"Type\": \"Event\",\n      \"Message\": \"farewell\",\n      \"Timestamp\": \"2026-04-22 17:51:06\"\n    }\n  ]\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "http://4.224.186.213/evaluation-service",
+      "type": "string",
+      "description": "API base URL for the notification service"
+    },
+    {
+      "key": "AUTH_TOKEN",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJzaGFubXVnYXBhdGVsa2FuaWMuMjNhaW1Aa29uZ3UuZWR1IiwiZXhwIjoxNzc5MDg1Mzk0LCJpYXQiOjE3NzkwODQ0OTQsImlzcyI6IkFmZm9yZCBNZWRpY2FsIFRlY2hub2xvZ2llcyBQcml2YXRlIExpbWl0ZWQiLCJqdGkiOiJmODU4OWM0My05OTdiLTRlMTQtYjZhMi0wY2QxY2YzMjg1ZDUiLCJsb2NhbGUiOiJlbi1JTiIsIm5hbWUiOiJzaGFubXVnYSBwYXRlbCBrYW5pIGMiLCJzdWIiOiIwNTI5NjllNi1iMWY0LTQwMjctOTVlNi1hOTZjYzk0NTU3OTIifSwiZW1haWwiOiJzaGFubXVnYXBhdGVsa2FuaWMuMjNhaW1Aa29uZ3UuZWR1IiwibmFtZSI6InNoYW5tdWdhIHBhdGVsIGthbmkgYyIsInJvbGxObyI6IjIzYWxyMDk3IiwiYWNjZXNzQ29kZSI6IlJ5WkJjeSIsImNsaWVudElEIjoiMDUyOTY5ZTYtYjFmNC00MDI3LTk1ZTYtYTk2Y2M5NDU1NzkyIiwiY2xpZW50U2VjcmV0IjoiRkRrY0dFbnVYSlNqWGZhdyJ9.86zwZty2lC7fhE9pmrKQ-YM6KCU70CuW0PTipDgD1Ew",
+      "type": "string",
+      "description": "Authentication token for API access"
+    }
+  ]
+}
