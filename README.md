@@ -116,18 +116,4 @@ export default defineConfig([
   },
 ])
 ```
-{
-    "email": "shanmugapatelkanic.23aim@kongu.edu",
-    "name": "shanmuga patel kani c",
-    "rollNo": "23alr097",
-    "accessCode": "RyZBcy",
-    "clientID": "052969e6-b1f4-4027-95e6-a96cc9455792",
-    "clientSecret": "FDkcGEnuXJSjXfaw"
-}
-
-{
-    "token_type": "Bearer",
-    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJzaGFubXVnYXBhdGVsa2FuaWMuMjNhaW1Aa29uZ3UuZWR1IiwiZXhwIjoxNzc5MDg1Mzk0LCJpYXQiOjE3NzkwODQ0OTQsImlzcyI6IkFmZm9yZCBNZWRpY2FsIFRlY2hub2xvZ2llcyBQcml2YXRlIExpbWl0ZWQiLCJqdGkiOiJmODU4OWM0My05OTdiLTRlMTQtYjZhMi0wY2QxY2YzMjg1ZDUiLCJsb2NhbGUiOiJlbi1JTiIsIm5hbWUiOiJzaGFubXVnYSBwYXRlbCBrYW5pIGMiLCJzdWIiOiIwNTI5NjllNi1iMWY0LTQwMjctOTVlNi1hOTZjYzk0NTU3OTIifSwiZW1haWwiOiJzaGFubXVnYXBhdGVsa2FuaWMuMjNhaW1Aa29uZ3UuZWR1IiwibmFtZSI6InNoYW5tdWdhIHBhdGVsIGthbmkgYyIsInJvbGxObyI6IjIzYWxyMDk3IiwiYWNjZXNzQ29kZSI6IlJ5WkJjeSIsImNsaWVudElEIjoiMDUyOTY5ZTYtYjFmNC00MDI3LTk1ZTYtYTk2Y2M5NDU1NzkyIiwiY2xpZW50U2VjcmV0IjoiRkRrY0dFbnVYSlNqWGZhdyJ9.86zwZty2lC7fhE9pmrKQ-YM6KCU70CuW0PTipDgD1Ew",
-    "expires_in": 1779085394
-}
 
